@@ -1,6 +1,6 @@
-# ¿Cuánto vale este piso y por qué? — Caso de estudio de XAI (idealista18, Madrid 2018)
+# Explicabilidad aplicada a precios de pisos en Madrid
 
-Proyecto final de Explainable AI (ICAI, curso 2026/27). Un modelo LightGBM predice el precio de anuncio de pisos en venta en Madrid, y SHAP, LIME y contrafactuales explican esas predicciones para tres tipos de usuario:
+Un modelo LightGBM predice el precio de anuncio de pisos en venta en Madrid, y SHAP, LIME y contrafactuales explican esas predicciones para tres tipos de usuario:
 
 - **Compradores:** ¿el precio pedido es razonable? ¿A qué puedo renunciar para encontrar una casa más barata?
 - **Vendedores e inversores:** ¿qué mejoras suben el valor?
