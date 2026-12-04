@@ -1,0 +1,109 @@
+{
+  "fuente": "Madrid_Sale.csv",
+  "inicial": {
+    "filas": 94815,
+    "columnas": 41
+  },
+  "nulos_iniciales": {
+    "CONSTRUCTIONYEAR": 55873,
+    "FLOORCLEAN": 3846,
+    "FLATLOCATIONID": 6387,
+    "CADASTRALQUALITYID": 1
+  },
+  "repetidos": {
+    "pisos_unicos": 75804,
+    "pisos_con_mas_de_una_fila": 13829,
+    "filas_sobrantes": 19011,
+    "max_filas_mismo_piso": 11,
+    "pisos_en_varios_periodos": 0
+  },
+  "repetidos_decision": {
+    "pisos_repetidos": 13829,
+    "quitados_por_ser_pisos_distintos": 783,
+    "motivo_metros_>10%": 469,
+    "motivo_habitaciones_distintas": 253,
+    "motivo_banos_distintos": 121,
+    "motivo_anuncios_a_>500m": 85,
+    "quitados_por_precio_>10%": 2205,
+    "quitados_total": 2988,
+    "conservados_con_el_precio_mas_bajo": 10841
+  },
+  "tras_repetidos": {
+    "filas": 72816,
+    "columnas": 41
+  },
+  "columnas_quitadas": {
+    "UNITPRICE": "fuga: PRICE / CONSTRUCTEDAREA",
+    "CONSTRUCTIONYEAR": "59 % nulos y años imposibles; CADCONSTRUCTIONYEAR (Catastro) la sustituye",
+    "ISPARKINGSPACEINCLUDEDINPRICE": "idéntica fila a fila a HASPARKINGSPACE",
+    "PARKINGSPACEPRICE": "codificación poco clara (precio+1, 1 en el 98 %); es el precio de otro bien"
+  },
+  "filas_quitadas": {
+    "menos_de_10_m2_por_habitacion": 7,
+    "cero_banos": 64,
+    "fuera_de_madrid_mas_de_1km": 1
+  },
+  "distritos_cruce": {
+    "dentro_de_un_poligono": 72714,
+    "en_dos_poligonos_por_solape": 6,
+    "asignados_al_mas_cercano": 30,
+    "distancia_max_asignada_m": 303.4,
+    "eliminados_fuera_de_madrid": 1
+  },
+  "distritos": {
+    "poligonos": 21,
+    "con_pisos": 21,
+    "min": {
+      "distrito": "Barajas",
+      "pisos": 723
+    },
+    "max": {
+      "distrito": "Centro",
+      "pisos": 8789
+    },
+    "mediana_pisos": 2998.0,
+    "pisos_por_distrito": {
+      "Centro": 8789,
+      "Salamanca": 6339,
+      "Carabanchel": 5040,
+      "Chamberí": 4764,
+      "Puente de Vallecas": 4544,
+      "Tetuán": 4427,
+      "Ciudad Lineal": 4253,
+      "Chamartín": 3847,
+      "Latina": 3725,
+      "Arganzuela": 3460,
+      "Retiro": 2998,
+      "San Blas-Canillejas": 2802,
+      "Villaverde": 2794,
+      "Hortaleza": 2785,
+      "Fuencarral-El Pardo": 2676,
+      "Moncloa-Aravaca": 2594,
+      "Usera": 2236,
+      "Villa de Vallecas": 2016,
+      "Moratalaz": 1017,
+      "Vicálvaro": 915,
+      "Barajas": 723
+    }
+  },
+  "final": {
+    "filas": 72744,
+    "columnas": 39
+  },
+  "nulos_finales": {
+    "FLOORCLEAN": 2941,
+    "FLATLOCATIONID": 4917,
+    "CADASTRALQUALITYID": 1
+  },
+  "split": {
+    "train": {
+      "filas": 58195,
+      "mediana_precio": 255000.0
+    },
+    "test": {
+      "filas": 14549,
+      "mediana_precio": 256000.0
+    },
+    "assetid_compartidos": 0
+  }
+}

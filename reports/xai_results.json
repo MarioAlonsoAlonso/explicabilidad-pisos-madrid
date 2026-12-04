@@ -1,0 +1,351 @@
+{
+  "shap_base_log": 12.5376584927384,
+  "shap_base_eur": 278635.1482785547,
+  "shap_error_aditividad_max": 8.526512829121202e-14,
+  "n_shap": 2000,
+  "global": {
+    "shap_media_abs_pct": {
+      "CONSTRUCTEDAREA": 38.26,
+      "DISTRITO": 21.53,
+      "LATITUDE": 7.37,
+      "DISTANCE_TO_CITY_CENTER": 6.82,
+      "BATHNUMBER": 6.76,
+      "HASLIFT": 6.4,
+      "DISTANCE_TO_CASTELLANA": 3.92,
+      "FLOORCLEAN": 3.21,
+      "BUILTTYPEID_2": 2.61,
+      "CADASTRALQUALITYID": 2.56,
+      "HASSWIMMINGPOOL": 2.37,
+      "PERIOD": 2.29,
+      "HASAIRCONDITIONING": 2.16,
+      "LONGITUDE": 1.97,
+      "HASPARKINGSPACE": 1.89,
+      "CADCONSTRUCTIONYEAR": 1.15,
+      "DISTANCE_TO_METRO": 1.07,
+      "ROOMNUMBER": 1.05,
+      "FLATLOCATIONID": 1.04,
+      "HASTERRACE": 0.77,
+      "HASDOORMAN": 0.68,
+      "HASWARDROBE": 0.68,
+      "CADDWELLINGCOUNT": 0.68,
+      "HASBOXROOM": 0.55,
+      "CADMAXBUILDINGFLOOR": 0.43,
+      "BUILTTYPEID_1": 0.4,
+      "HASGARDEN": 0.24,
+      "AMENITYID": 0.17,
+      "BUILTTYPEID_3": 0.15,
+      "HASSOUTHORIENTATION": 0.11,
+      "ISDUPLEX": 0.07,
+      "ISSTUDIO": 0.07,
+      "HASWESTORIENTATION": 0.07,
+      "HASEASTORIENTATION": 0.06,
+      "ISINTOPFLOOR": 0.05,
+      "HASNORTHORIENTATION": 0.04
+    },
+    "permutacion_aumento_MAE_log": {
+      "CONSTRUCTEDAREA": 0.3039,
+      "DISTRITO": 0.1418,
+      "LATITUDE": 0.0659,
+      "DISTANCE_TO_CITY_CENTER": 0.0441,
+      "BATHNUMBER": 0.0182,
+      "HASLIFT": 0.0185,
+      "DISTANCE_TO_CASTELLANA": 0.0241,
+      "FLOORCLEAN": 0.0203,
+      "BUILTTYPEID_2": 0.0089,
+      "CADASTRALQUALITYID": 0.0066,
+      "HASSWIMMINGPOOL": 0.0096,
+      "PERIOD": 0.0056,
+      "HASAIRCONDITIONING": 0.0036,
+      "LONGITUDE": 0.0153,
+      "HASPARKINGSPACE": 0.005,
+      "CADCONSTRUCTIONYEAR": 0.0079,
+      "DISTANCE_TO_METRO": 0.0079,
+      "ROOMNUMBER": 0.0065,
+      "FLATLOCATIONID": 0.0027,
+      "HASTERRACE": 0.0022,
+      "HASDOORMAN": 0.0014,
+      "HASWARDROBE": 0.0011,
+      "CADDWELLINGCOUNT": 0.0049,
+      "HASBOXROOM": 0.0009,
+      "CADMAXBUILDINGFLOOR": 0.0022,
+      "BUILTTYPEID_1": 0.002,
+      "HASGARDEN": 0.0007,
+      "AMENITYID": 0.0002,
+      "BUILTTYPEID_3": 0.0002,
+      "HASSOUTHORIENTATION": 0.0003,
+      "ISDUPLEX": 0.0002,
+      "ISSTUDIO": 0.0001,
+      "HASWESTORIENTATION": 0.0002,
+      "HASEASTORIENTATION": 0.0001,
+      "ISINTOPFLOOR": 0.0001,
+      "HASNORTHORIENTATION": 0.0001
+    },
+    "spearman_shap_vs_permutacion": 0.964,
+    "spearman_top15": 0.896,
+    "grupos_pct": {
+      "Tamaño": 46.51,
+      "Ubicación": 35.58,
+      "Edificio": 7.59,
+      "Estado y calidad": 4.59,
+      "Planta y orientación": 3.65,
+      "Extras del piso": 3.54,
+      "Fecha del anuncio": 2.29
+    }
+  },
+  "locales": {
+    "Piso típico": {
+      "ASSETID": "A12851951660662621121",
+      "distrito": "Puente de Vallecas",
+      "precio_real": 256000.0,
+      "precio_predicho": 261633,
+      "real/predicho": 0.978,
+      "metros": 95,
+      "shap_top_pct": {
+        "Distrito (precio medio)": -27.4,
+        "Piscina": 9.9,
+        "Latitud": -8.6,
+        "Ascensor": 9.3,
+        "Baños": 6.6,
+        "Parking": 5.2,
+        "Trimestre": -3.6,
+        "Distancia a la Castellana": -3.3,
+        "Planta": 3.4,
+        "Año de construcción": 3.1
+      },
+      "lime_top_pct": {
+        "Distrito ≤ 173 k€": -26.4,
+        "Latitud ≤ 40,40": -16.4,
+        "Ascensor sí": 12.4,
+        "Obra nueva no": -10.1,
+        "Dist. Sol > 6,3 km": -9.0,
+        "Estudio no": 9.3,
+        "Piscina sí": 8.0,
+        "A reformar no": 7.6,
+        "Dúplex no": -5.2,
+        "Dist. Castellana > 3,9 km": -5.0
+      },
+      "lime_r2_local": 0.126,
+      "solape_top5_shap_lime": 3,
+      "mismo_signo_en_comunes_%": 100.0
+    },
+    "Piso de lujo": {
+      "ASSETID": "A17586550326108954574",
+      "distrito": "Salamanca",
+      "precio_real": 1921000.0,
+      "precio_predicho": 2077566,
+      "real/predicho": 0.925,
+      "metros": 220,
+      "shap_top_pct": {
+        "Metros construidos": 161.7,
+        "Distrito (precio medio)": 24.4,
+        "Distancia a Sol": 19.4,
+        "Baños": 14.3,
+        "Distancia a la Castellana": 12.8,
+        "Longitud": 9.8,
+        "Latitud": 8.4,
+        "Ascensor": 3.6,
+        "Habitaciones": 3.5,
+        "Parking": 2.9
+      },
+      "lime_top_pct": {
+        "Superficie > 115 m²": 130.5,
+        "Distrito > 442 k€": 31.2,
+        "Dist. Sol ≤ 2,4 km": 17.9,
+        "Baños > 2": 15.7,
+        "Ascensor sí": 12.0,
+        "Piscina no": -10.1,
+        "A reformar no": 10.4,
+        "Dist. Castellana ≤ 1,0 km": 9.9,
+        "Latitud 40,42–40,44": 9.2,
+        "Obra nueva no": -6.8
+      },
+      "lime_r2_local": 0.628,
+      "solape_top5_shap_lime": 4,
+      "mismo_signo_en_comunes_%": 100.0
+    },
+    "Posible sobreprecio": {
+      "ASSETID": "A17970762482619132741",
+      "distrito": "Puente de Vallecas",
+      "precio_real": 252000.0,
+      "precio_predicho": 161204,
+      "real/predicho": 1.563,
+      "metros": 80,
+      "shap_top_pct": {
+        "Distrito (precio medio)": -29.7,
+        "Metros construidos": -11.7,
+        "Latitud": -8.4,
+        "Ascensor": 7.2,
+        "Baños": 6.0,
+        "Trimestre": -3.7,
+        "Distancia a Sol": -2.9,
+        "Piscina": -2.9,
+        "Parking": -2.6,
+        "Viviendas en el edificio": 2.6
+      },
+      "lime_top_pct": {
+        "Distrito ≤ 173 k€": -27.0,
+        "Superficie 62–82 m²": -22.6,
+        "Latitud ≤ 40,40": -15.6,
+        "Obra nueva no": -10.7,
+        "Dist. Sol 4,2–6,3 km": -9.7,
+        "Ascensor sí": 10.4,
+        "A reformar no": 9.1,
+        "Piscina no": -7.3,
+        "Estudio no": 6.8,
+        "Dúplex no": -5.4
+      },
+      "lime_r2_local": 0.171,
+      "solape_top5_shap_lime": 3,
+      "mismo_signo_en_comunes_%": 100.0
+    },
+    "Piso a reformar": {
+      "ASSETID": "A12850850616099949613",
+      "distrito": "Chamartín",
+      "precio_real": 280000.0,
+      "precio_predicho": 308851,
+      "real/predicho": 0.907,
+      "metros": 75,
+      "shap_top_pct": {
+        "Distrito (precio medio)": 31.7,
+        "Metros construidos": -13.9,
+        "Latitud": 7.9,
+        "Calidad catastral": -6.1,
+        "Baños": -5.8,
+        "A reformar": -5.8,
+        "Ascensor": 5.7,
+        "Parking": 4.8,
+        "Trimestre": -4.0,
+        "Distancia a la Castellana": 3.7
+      },
+      "lime_top_pct": {
+        "Distrito > 442 k€": 29.3,
+        "Superficie 62–82 m²": -22.5,
+        "Ascensor sí": 11.2,
+        "Piscina no": -9.7,
+        "Obra nueva no": -9.1,
+        "A reformar sí": -8.9,
+        "Baños ≤ 1": -8.6,
+        "Latitud 40,42–40,44": 8.3,
+        "Estudio no": 6.9,
+        "Planta ≤ 1": -6.5
+      },
+      "lime_r2_local": 0.134,
+      "solape_top5_shap_lime": 2,
+      "mismo_signo_en_comunes_%": 100.0
+    }
+  },
+  "contrafactual_piso_a_reformar": {
+    "precio_actual_predicho": 308851,
+    "acciones_posibles": [
+      "Reformar",
+      "Poner aire acondicionado"
+    ],
+    "todas": [
+      {
+        "acciones": "Reformar",
+        "n": 1,
+        "precio": 323716,
+        "subida_eur": 14864,
+        "subida_%": 4.81
+      },
+      {
+        "acciones": "Poner aire acondicionado",
+        "n": 1,
+        "precio": 323444,
+        "subida_eur": 14592,
+        "subida_%": 4.72
+      },
+      {
+        "acciones": "Reformar + Poner aire acondicionado",
+        "n": 2,
+        "precio": 342075,
+        "subida_eur": 33223,
+        "subida_%": 10.76
+      }
+    ],
+    "objetivo_%": 10.0,
+    "contrafactual_minimo": {
+      "acciones": "Reformar + Poner aire acondicionado",
+      "n": 2,
+      "precio": 342075,
+      "subida_eur": 33223,
+      "subida_%": 10.76
+    },
+    "objetivo_alcanzable": true,
+    "maxima_subida_posible": {
+      "acciones": "Reformar + Poner aire acondicionado",
+      "n": 2,
+      "precio": 342075,
+      "subida_eur": 33223,
+      "subida_%": 10.76
+    }
+  },
+  "what_if": {
+    "reformar": {
+      "pisos": 2708,
+      "subida_mediana_%": 8.5,
+      "subida_mediana_eur": 21900,
+      "por_zona": [
+        {
+          "zona": "<2 km de Sol",
+          "pisos": 567,
+          "subida_mediana_pct": 7.0,
+          "subida_mediana_eur": 28140.8
+        },
+        {
+          "zona": "2-4 km",
+          "pisos": 968,
+          "subida_mediana_pct": 8.4,
+          "subida_mediana_eur": 29431.3
+        },
+        {
+          "zona": "4-7 km",
+          "pisos": 885,
+          "subida_mediana_pct": 9.2,
+          "subida_mediana_eur": 16739.4
+        },
+        {
+          "zona": ">7 km",
+          "pisos": 288,
+          "subida_mediana_pct": 8.8,
+          "subida_mediana_eur": 13039.5
+        }
+      ]
+    },
+    "ascensor": {
+      "pisos": 4277,
+      "por_planta": [
+        {
+          "planta": "bajo/sótano",
+          "pisos": 767,
+          "subida_mediana_pct": 8.5,
+          "subida_mediana_eur": 10994.4
+        },
+        {
+          "planta": "1ª",
+          "pisos": 1025,
+          "subida_mediana_pct": 9.3,
+          "subida_mediana_eur": 14073.1
+        },
+        {
+          "planta": "2ª",
+          "pisos": 988,
+          "subida_mediana_pct": 13.0,
+          "subida_mediana_eur": 19072.6
+        },
+        {
+          "planta": "3ª",
+          "pisos": 848,
+          "subida_mediana_pct": 14.1,
+          "subida_mediana_eur": 21185.5
+        },
+        {
+          "planta": "4ª+",
+          "pisos": 649,
+          "subida_mediana_pct": 18.2,
+          "subida_mediana_eur": 25284.2
+        }
+      ]
+    }
+  }
+}

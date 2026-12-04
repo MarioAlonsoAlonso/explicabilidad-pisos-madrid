@@ -1,0 +1,17 @@
+pandas==3.1.1
+numpy==2.4.6
+pyarrow==26.0.1
+geopandas==1.2.0
+shapely==2.2.0
+scikit-learn==1.9.1
+kagglehub==1.0.3
+rdata==1.1.0
+matplotlib==3.11.2
+joblib==1.6.0
+lightgbm==4.7.0
+scipy==1.17.1
+ipykernel==7.4.0
+jupyter==1.1.1
+lime==0.2.0.1
+nbconvert==7.17.2
+shap==0.51.0

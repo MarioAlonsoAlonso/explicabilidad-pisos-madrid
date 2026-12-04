@@ -1,0 +1,804 @@
+{
+  "restricciones_monotonas": {
+    "HASLIFT": 1,
+    "HASAIRCONDITIONING": 1,
+    "HASPARKINGSPACE": 1,
+    "HASTERRACE": 1,
+    "HASWARDROBE": 1,
+    "HASBOXROOM": 1,
+    "HASSWIMMINGPOOL": 1,
+    "HASDOORMAN": 1,
+    "HASGARDEN": 1,
+    "BUILTTYPEID_1": 1,
+    "BUILTTYPEID_2": -1,
+    "BUILTTYPEID_3": 1
+  },
+  "variables_quitadas": [
+    "HASNORTHORIENTATION",
+    "HASSOUTHORIENTATION",
+    "HASEASTORIENTATION",
+    "HASWESTORIENTATION",
+    "ISSTUDIO",
+    "ISDUPLEX",
+    "ISINTOPFLOOR",
+    "AMENITYID",
+    "HASGARDEN",
+    "BUILTTYPEID_3"
+  ],
+  "auditoria_antes": [
+    {
+      "cambio": "Acción: reformar",
+      "tipo": "Acción",
+      "pisos": 2708,
+      "baja_el_precio_%": 1.7,
+      "peor_caso_%": -5.8,
+      "cambio_mediano_%": 8.5
+    },
+    {
+      "cambio": "Acción: instalar ascensor",
+      "tipo": "Acción",
+      "pisos": 4503,
+      "baja_el_precio_%": 2.62,
+      "peor_caso_%": -14.7,
+      "cambio_mediano_%": 12.2
+    },
+    {
+      "cambio": "Acción: poner aire acondicionado",
+      "tipo": "Acción",
+      "pisos": 8213,
+      "baja_el_precio_%": 4.74,
+      "peor_caso_%": -6.8,
+      "cambio_mediano_%": 4.1
+    },
+    {
+      "cambio": "Acción: poner armarios empotrados",
+      "tipo": "Acción",
+      "pisos": 6372,
+      "baja_el_precio_%": 24.28,
+      "peor_caso_%": -8.5,
+      "cambio_mediano_%": 1.5
+    },
+    {
+      "cambio": "Comparación: con parking vs. sin",
+      "tipo": "Comparación",
+      "pisos": 11356,
+      "baja_el_precio_%": 3.81,
+      "peor_caso_%": -10.0,
+      "cambio_mediano_%": 5.9
+    },
+    {
+      "cambio": "Comparación: con terraza vs. sin",
+      "tipo": "Comparación",
+      "pisos": 9369,
+      "baja_el_precio_%": 18.33,
+      "peor_caso_%": -7.8,
+      "cambio_mediano_%": 1.6
+    },
+    {
+      "cambio": "Comparación: con trastero vs. sin",
+      "tipo": "Comparación",
+      "pisos": 10896,
+      "baja_el_precio_%": 17.12,
+      "peor_caso_%": -8.3,
+      "cambio_mediano_%": 1.3
+    },
+    {
+      "cambio": "No restringida: +1 habitación (mismos m²)",
+      "tipo": "No restringida",
+      "pisos": 14549,
+      "baja_el_precio_%": 35.37,
+      "peor_caso_%": -16.9,
+      "cambio_mediano_%": 0.7
+    }
+  ],
+  "auditoria_despues": [
+    {
+      "cambio": "Acción: reformar",
+      "tipo": "Acción",
+      "pisos": 2708,
+      "baja_el_precio_%": 0.0,
+      "peor_caso_%": 0.9,
+      "cambio_mediano_%": 8.6
+    },
+    {
+      "cambio": "Acción: instalar ascensor",
+      "tipo": "Acción",
+      "pisos": 4503,
+      "baja_el_precio_%": 0.0,
+      "peor_caso_%": 0.4,
+      "cambio_mediano_%": 14.4
+    },
+    {
+      "cambio": "Acción: poner aire acondicionado",
+      "tipo": "Acción",
+      "pisos": 8213,
+      "baja_el_precio_%": 0.0,
+      "peor_caso_%": 0.1,
+      "cambio_mediano_%": 4.4
+    },
+    {
+      "cambio": "Acción: poner armarios empotrados",
+      "tipo": "Acción",
+      "pisos": 6372,
+      "baja_el_precio_%": 0.05,
+      "peor_caso_%": -0.1,
+      "cambio_mediano_%": 1.6
+    },
+    {
+      "cambio": "Comparación: con parking vs. sin",
+      "tipo": "Comparación",
+      "pisos": 11356,
+      "baja_el_precio_%": 0.04,
+      "peor_caso_%": -0.1,
+      "cambio_mediano_%": 4.8
+    },
+    {
+      "cambio": "Comparación: con terraza vs. sin",
+      "tipo": "Comparación",
+      "pisos": 9369,
+      "baja_el_precio_%": 0.68,
+      "peor_caso_%": -0.0,
+      "cambio_mediano_%": 1.6
+    },
+    {
+      "cambio": "Comparación: con trastero vs. sin",
+      "tipo": "Comparación",
+      "pisos": 10896,
+      "baja_el_precio_%": 0.07,
+      "peor_caso_%": -0.0,
+      "cambio_mediano_%": 1.0
+    },
+    {
+      "cambio": "No restringida: +1 habitación (mismos m²)",
+      "tipo": "No restringida",
+      "pisos": 14549,
+      "baja_el_precio_%": 34.9,
+      "peor_caso_%": -17.1,
+      "cambio_mediano_%": 0.8
+    }
+  ],
+  "metricas": {
+    "test_original": {
+      "MAE_eur": 46563.05405268878,
+      "MAPE_%": 12.365324263894498,
+      "MdAPE_%": 8.76404537005045,
+      "dentro_10%_%": 55.605196233418106,
+      "R2_log": 0.948359313384592,
+      "R2_eur": 0.9362868844261533
+    },
+    "test_mejorado": {
+      "MAE_eur": 47118.72406519028,
+      "MAPE_%": 12.497237147969347,
+      "MdAPE_%": 8.855583320812315,
+      "dentro_10%_%": 55.04158361399409,
+      "R2_log": 0.9474276111800344,
+      "R2_eur": 0.9352041728154845
+    }
+  },
+  "valor_por_distrito": [
+    {
+      "accion": "Reformar",
+      "distrito": "Arganzuela",
+      "pisos": 143,
+      "subida_mediana_%": 10.0,
+      "subida_mediana_eur": 26877
+    },
+    {
+      "accion": "Reformar",
+      "distrito": "Barajas",
+      "pisos": 16,
+      "subida_mediana_%": 8.2,
+      "subida_mediana_eur": 19194
+    },
+    {
+      "accion": "Reformar",
+      "distrito": "Carabanchel",
+      "pisos": 149,
+      "subida_mediana_%": 11.7,
+      "subida_mediana_eur": 14552
+    },
+    {
+      "accion": "Reformar",
+      "distrito": "Centro",
+      "pisos": 308,
+      "subida_mediana_%": 7.8,
+      "subida_mediana_eur": 31388
+    },
+    {
+      "accion": "Reformar",
+      "distrito": "Chamartín",
+      "pisos": 185,
+      "subida_mediana_%": 6.9,
+      "subida_mediana_eur": 37912
+    },
+    {
+      "accion": "Reformar",
+      "distrito": "Chamberí",
+      "pisos": 273,
+      "subida_mediana_%": 6.5,
+      "subida_mediana_eur": 39868
+    },
+    {
+      "accion": "Reformar",
+      "distrito": "Ciudad Lineal",
+      "pisos": 164,
+      "subida_mediana_%": 10.1,
+      "subida_mediana_eur": 18099
+    },
+    {
+      "accion": "Reformar",
+      "distrito": "Fuencarral-El Pardo",
+      "pisos": 82,
+      "subida_mediana_%": 8.1,
+      "subida_mediana_eur": 18048
+    },
+    {
+      "accion": "Reformar",
+      "distrito": "Hortaleza",
+      "pisos": 55,
+      "subida_mediana_%": 8.5,
+      "subida_mediana_eur": 16238
+    },
+    {
+      "accion": "Reformar",
+      "distrito": "Latina",
+      "pisos": 138,
+      "subida_mediana_%": 10.9,
+      "subida_mediana_eur": 15966
+    },
+    {
+      "accion": "Reformar",
+      "distrito": "Moncloa-Aravaca",
+      "pisos": 95,
+      "subida_mediana_%": 8.4,
+      "subida_mediana_eur": 28336
+    },
+    {
+      "accion": "Reformar",
+      "distrito": "Moratalaz",
+      "pisos": 42,
+      "subida_mediana_%": 8.4,
+      "subida_mediana_eur": 14733
+    },
+    {
+      "accion": "Reformar",
+      "distrito": "Puente de Vallecas",
+      "pisos": 115,
+      "subida_mediana_%": 12.6,
+      "subida_mediana_eur": 12781
+    },
+    {
+      "accion": "Reformar",
+      "distrito": "Retiro",
+      "pisos": 150,
+      "subida_mediana_%": 8.3,
+      "subida_mediana_eur": 38821
+    },
+    {
+      "accion": "Reformar",
+      "distrito": "Salamanca",
+      "pisos": 347,
+      "subida_mediana_%": 7.5,
+      "subida_mediana_eur": 45115
+    },
+    {
+      "accion": "Reformar",
+      "distrito": "San Blas-Canillejas",
+      "pisos": 91,
+      "subida_mediana_%": 8.0,
+      "subida_mediana_eur": 10699
+    },
+    {
+      "accion": "Reformar",
+      "distrito": "Tetuán",
+      "pisos": 202,
+      "subida_mediana_%": 9.9,
+      "subida_mediana_eur": 23565
+    },
+    {
+      "accion": "Reformar",
+      "distrito": "Usera",
+      "pisos": 66,
+      "subida_mediana_%": 10.8,
+      "subida_mediana_eur": 14944
+    },
+    {
+      "accion": "Reformar",
+      "distrito": "Vicálvaro",
+      "pisos": 17,
+      "subida_mediana_%": 11.8,
+      "subida_mediana_eur": 12754
+    },
+    {
+      "accion": "Reformar",
+      "distrito": "Villa de Vallecas",
+      "pisos": 21,
+      "subida_mediana_%": 8.7,
+      "subida_mediana_eur": 11256
+    },
+    {
+      "accion": "Reformar",
+      "distrito": "Villaverde",
+      "pisos": 49,
+      "subida_mediana_%": 8.9,
+      "subida_mediana_eur": 9608
+    },
+    {
+      "accion": "Ascensor (planta ≥ 2)",
+      "distrito": "Arganzuela",
+      "pisos": 65,
+      "subida_mediana_%": 10.6,
+      "subida_mediana_eur": 17769
+    },
+    {
+      "accion": "Ascensor (planta ≥ 2)",
+      "distrito": "Barajas",
+      "pisos": 20,
+      "subida_mediana_%": 16.9,
+      "subida_mediana_eur": 31249
+    },
+    {
+      "accion": "Ascensor (planta ≥ 2)",
+      "distrito": "Carabanchel",
+      "pisos": 318,
+      "subida_mediana_%": 16.7,
+      "subida_mediana_eur": 20233
+    },
+    {
+      "accion": "Ascensor (planta ≥ 2)",
+      "distrito": "Centro",
+      "pisos": 448,
+      "subida_mediana_%": 9.0,
+      "subida_mediana_eur": 22911
+    },
+    {
+      "accion": "Ascensor (planta ≥ 2)",
+      "distrito": "Chamartín",
+      "pisos": 32,
+      "subida_mediana_%": 12.3,
+      "subida_mediana_eur": 36161
+    },
+    {
+      "accion": "Ascensor (planta ≥ 2)",
+      "distrito": "Chamberí",
+      "pisos": 51,
+      "subida_mediana_%": 11.3,
+      "subida_mediana_eur": 33938
+    },
+    {
+      "accion": "Ascensor (planta ≥ 2)",
+      "distrito": "Ciudad Lineal",
+      "pisos": 188,
+      "subida_mediana_%": 15.8,
+      "subida_mediana_eur": 25062
+    },
+    {
+      "accion": "Ascensor (planta ≥ 2)",
+      "distrito": "Fuencarral-El Pardo",
+      "pisos": 40,
+      "subida_mediana_%": 22.9,
+      "subida_mediana_eur": 34965
+    },
+    {
+      "accion": "Ascensor (planta ≥ 2)",
+      "distrito": "Hortaleza",
+      "pisos": 57,
+      "subida_mediana_%": 17.5,
+      "subida_mediana_eur": 28587
+    },
+    {
+      "accion": "Ascensor (planta ≥ 2)",
+      "distrito": "Latina",
+      "pisos": 181,
+      "subida_mediana_%": 16.4,
+      "subida_mediana_eur": 21046
+    },
+    {
+      "accion": "Ascensor (planta ≥ 2)",
+      "distrito": "Moncloa-Aravaca",
+      "pisos": 42,
+      "subida_mediana_%": 12.6,
+      "subida_mediana_eur": 24788
+    },
+    {
+      "accion": "Ascensor (planta ≥ 2)",
+      "distrito": "Moratalaz",
+      "pisos": 31,
+      "subida_mediana_%": 13.5,
+      "subida_mediana_eur": 19718
+    },
+    {
+      "accion": "Ascensor (planta ≥ 2)",
+      "distrito": "Puente de Vallecas",
+      "pisos": 277,
+      "subida_mediana_%": 14.9,
+      "subida_mediana_eur": 16770
+    },
+    {
+      "accion": "Ascensor (planta ≥ 2)",
+      "distrito": "Retiro",
+      "pisos": 15,
+      "subida_mediana_%": 10.0,
+      "subida_mediana_eur": 22610
+    },
+    {
+      "accion": "Ascensor (planta ≥ 2)",
+      "distrito": "Salamanca",
+      "pisos": 63,
+      "subida_mediana_%": 9.6,
+      "subida_mediana_eur": 28616
+    },
+    {
+      "accion": "Ascensor (planta ≥ 2)",
+      "distrito": "San Blas-Canillejas",
+      "pisos": 133,
+      "subida_mediana_%": 20.8,
+      "subida_mediana_eur": 23896
+    },
+    {
+      "accion": "Ascensor (planta ≥ 2)",
+      "distrito": "Tetuán",
+      "pisos": 152,
+      "subida_mediana_%": 18.3,
+      "subida_mediana_eur": 33881
+    },
+    {
+      "accion": "Ascensor (planta ≥ 2)",
+      "distrito": "Usera",
+      "pisos": 133,
+      "subida_mediana_%": 15.5,
+      "subida_mediana_eur": 19710
+    },
+    {
+      "accion": "Ascensor (planta ≥ 2)",
+      "distrito": "Vicálvaro",
+      "pisos": 33,
+      "subida_mediana_%": 20.8,
+      "subida_mediana_eur": 23153
+    },
+    {
+      "accion": "Ascensor (planta ≥ 2)",
+      "distrito": "Villa de Vallecas",
+      "pisos": 50,
+      "subida_mediana_%": 15.9,
+      "subida_mediana_eur": 17382
+    },
+    {
+      "accion": "Ascensor (planta ≥ 2)",
+      "distrito": "Villaverde",
+      "pisos": 156,
+      "subida_mediana_%": 16.4,
+      "subida_mediana_eur": 15222
+    }
+  ],
+  "comprador": {
+    "piso": {
+      "ASSETID": "A14144312789073226992",
+      "distrito": "Hortaleza",
+      "precio_real": 400000.0,
+      "metros": 103.0,
+      "habitaciones": 3,
+      "banos": 2
+    },
+    "concesiones": {
+      "precio_predicho": 406563,
+      "concesiones_posibles": [
+        "Sin parking",
+        "Sin terraza",
+        "Sin piscina",
+        "Sin armarios empotrados",
+        "Sin ascensor",
+        "A reformar",
+        "10 % menos de metros"
+      ],
+      "individuales": [
+        {
+          "concesiones": "Sin piscina",
+          "n": 1,
+          "precio": 323867.0,
+          "ahorro_eur": 82696.0,
+          "ahorro_%": 20.34
+        },
+        {
+          "concesiones": "Sin ascensor",
+          "n": 1,
+          "precio": 345356.0,
+          "ahorro_eur": 61207.0,
+          "ahorro_%": 15.05
+        },
+        {
+          "concesiones": "Sin parking",
+          "n": 1,
+          "precio": 364773.0,
+          "ahorro_eur": 41791.0,
+          "ahorro_%": 10.28
+        },
+        {
+          "concesiones": "10 % menos de metros",
+          "n": 1,
+          "precio": 378488.0,
+          "ahorro_eur": 28075.0,
+          "ahorro_%": 6.91
+        },
+        {
+          "concesiones": "A reformar",
+          "n": 1,
+          "precio": 381078.0,
+          "ahorro_eur": 25485.0,
+          "ahorro_%": 6.27
+        },
+        {
+          "concesiones": "Sin terraza",
+          "n": 1,
+          "precio": 401593.0,
+          "ahorro_eur": 4970.0,
+          "ahorro_%": 1.22
+        },
+        {
+          "concesiones": "Sin armarios empotrados",
+          "n": 1,
+          "precio": 405614.0,
+          "ahorro_eur": 949.0,
+          "ahorro_%": 0.23
+        }
+      ],
+      "objetivo_%": 10.0,
+      "minima": {
+        "concesiones": "Sin piscina",
+        "n": 1,
+        "precio": 323867.0,
+        "ahorro_eur": 82696.0,
+        "ahorro_%": 20.34
+      },
+      "maximo_ahorro": {
+        "concesiones": "Sin parking + Sin terraza + Sin piscina + Sin armarios empotrados + Sin ascensor + A reformar + 10 % menos de metros",
+        "n": 7,
+        "precio": 199318.0,
+        "ahorro_eur": 207245.0,
+        "ahorro_%": 50.97
+      }
+    },
+    "cambio_de_zona": [
+      {
+        "distrito": "Villaverde",
+        "ubicaciones": 200,
+        "precio_p10": 223280,
+        "precio_mediano": 239157,
+        "precio_p90": 263930,
+        "ahorro_mediano_%": 41.2
+      },
+      {
+        "distrito": "Villa de Vallecas",
+        "ubicaciones": 200,
+        "precio_p10": 229289,
+        "precio_mediano": 243122,
+        "precio_p90": 252848,
+        "ahorro_mediano_%": 40.2
+      },
+      {
+        "distrito": "Puente de Vallecas",
+        "ubicaciones": 200,
+        "precio_p10": 227977,
+        "precio_mediano": 254022,
+        "precio_p90": 282088,
+        "ahorro_mediano_%": 37.5
+      },
+      {
+        "distrito": "Vicálvaro",
+        "ubicaciones": 200,
+        "precio_p10": 225611,
+        "precio_mediano": 265825,
+        "precio_p90": 280584,
+        "ahorro_mediano_%": 34.6
+      },
+      {
+        "distrito": "Usera",
+        "ubicaciones": 200,
+        "precio_p10": 235211,
+        "precio_mediano": 287829,
+        "precio_p90": 345213,
+        "ahorro_mediano_%": 29.2
+      },
+      {
+        "distrito": "Carabanchel",
+        "ubicaciones": 200,
+        "precio_p10": 272402,
+        "precio_mediano": 292306,
+        "precio_p90": 356989,
+        "ahorro_mediano_%": 28.1
+      },
+      {
+        "distrito": "Latina",
+        "ubicaciones": 200,
+        "precio_p10": 289641,
+        "precio_mediano": 316328,
+        "precio_p90": 354547,
+        "ahorro_mediano_%": 22.2
+      },
+      {
+        "distrito": "San Blas-Canillejas",
+        "ubicaciones": 200,
+        "precio_p10": 318970,
+        "precio_mediano": 333605,
+        "precio_p90": 359722,
+        "ahorro_mediano_%": 17.9
+      },
+      {
+        "distrito": "Moratalaz",
+        "ubicaciones": 200,
+        "precio_p10": 316903,
+        "precio_mediano": 341236,
+        "precio_p90": 367328,
+        "ahorro_mediano_%": 16.1
+      },
+      {
+        "distrito": "Barajas",
+        "ubicaciones": 200,
+        "precio_p10": 367099,
+        "precio_mediano": 381479,
+        "precio_p90": 393583,
+        "ahorro_mediano_%": 6.2
+      },
+      {
+        "distrito": "Ciudad Lineal",
+        "ubicaciones": 200,
+        "precio_p10": 372414,
+        "precio_mediano": 399259,
+        "precio_p90": 467686,
+        "ahorro_mediano_%": 1.8
+      },
+      {
+        "distrito": "Hortaleza",
+        "ubicaciones": 200,
+        "precio_p10": 371670,
+        "precio_mediano": 405477,
+        "precio_p90": 447532,
+        "ahorro_mediano_%": 0.3
+      },
+      {
+        "distrito": "Fuencarral-El Pardo",
+        "ubicaciones": 200,
+        "precio_p10": 383807,
+        "precio_mediano": 412858,
+        "precio_p90": 434603,
+        "ahorro_mediano_%": -1.5
+      },
+      {
+        "distrito": "Moncloa-Aravaca",
+        "ubicaciones": 200,
+        "precio_p10": 399163,
+        "precio_mediano": 447436,
+        "precio_p90": 630223,
+        "ahorro_mediano_%": -10.1
+      },
+      {
+        "distrito": "Tetuán",
+        "ubicaciones": 200,
+        "precio_p10": 425275,
+        "precio_mediano": 457066,
+        "precio_p90": 523384,
+        "ahorro_mediano_%": -12.4
+      },
+      {
+        "distrito": "Arganzuela",
+        "ubicaciones": 200,
+        "precio_p10": 473729,
+        "precio_mediano": 511110,
+        "precio_p90": 549724,
+        "ahorro_mediano_%": -25.7
+      },
+      {
+        "distrito": "Retiro",
+        "ubicaciones": 200,
+        "precio_p10": 459574,
+        "precio_mediano": 522446,
+        "precio_p90": 661400,
+        "ahorro_mediano_%": -28.5
+      },
+      {
+        "distrito": "Chamartín",
+        "ubicaciones": 200,
+        "precio_p10": 490071,
+        "precio_mediano": 552416,
+        "precio_p90": 629066,
+        "ahorro_mediano_%": -35.9
+      },
+      {
+        "distrito": "Centro",
+        "ubicaciones": 200,
+        "precio_p10": 526607,
+        "precio_mediano": 601365,
+        "precio_p90": 663403,
+        "ahorro_mediano_%": -47.9
+      },
+      {
+        "distrito": "Chamberí",
+        "ubicaciones": 200,
+        "precio_p10": 624441,
+        "precio_mediano": 652975,
+        "precio_p90": 707114,
+        "ahorro_mediano_%": -60.6
+      },
+      {
+        "distrito": "Salamanca",
+        "ubicaciones": 200,
+        "precio_p10": 489065,
+        "precio_mediano": 671872,
+        "precio_p90": 778332,
+        "ahorro_mediano_%": -65.3
+      }
+    ],
+    "concesiones_poblacion": [
+      {
+        "concesion": "Sin ascensor",
+        "pisos": 10046,
+        "ahorro_mediano_%": 10.5,
+        "ahorro_mediano_eur": 34823,
+        "encarece_%_pisos": 0.0
+      },
+      {
+        "concesion": "Sin piscina",
+        "pisos": 2076,
+        "ahorro_mediano_%": 9.8,
+        "ahorro_mediano_eur": 39071,
+        "encarece_%_pisos": 0.0
+      },
+      {
+        "concesion": "A reformar",
+        "pisos": 11841,
+        "ahorro_mediano_%": 8.7,
+        "ahorro_mediano_eur": 21830,
+        "encarece_%_pisos": 0.0
+      },
+      {
+        "concesion": "10 % menos de metros",
+        "pisos": 14549,
+        "ahorro_mediano_%": 6.2,
+        "ahorro_mediano_eur": 15156,
+        "encarece_%_pisos": 2.17
+      },
+      {
+        "concesion": "Sin parking",
+        "pisos": 3193,
+        "ahorro_mediano_%": 4.7,
+        "ahorro_mediano_eur": 18891,
+        "encarece_%_pisos": 0.0
+      },
+      {
+        "concesion": "Sin aire acondicionado",
+        "pisos": 6336,
+        "ahorro_mediano_%": 3.6,
+        "ahorro_mediano_eur": 10006,
+        "encarece_%_pisos": 0.0
+      },
+      {
+        "concesion": "Sin terraza",
+        "pisos": 5180,
+        "ahorro_mediano_%": 1.1,
+        "ahorro_mediano_eur": 3039,
+        "encarece_%_pisos": 0.48
+      },
+      {
+        "concesion": "Sin armarios empotrados",
+        "pisos": 8177,
+        "ahorro_mediano_%": 0.9,
+        "ahorro_mediano_eur": 2141,
+        "encarece_%_pisos": 0.01
+      },
+      {
+        "concesion": "Sin trastero",
+        "pisos": 3653,
+        "ahorro_mediano_%": 0.8,
+        "ahorro_mediano_eur": 2967,
+        "encarece_%_pisos": 0.03
+      },
+      {
+        "concesion": "Sin portero",
+        "pisos": 3624,
+        "ahorro_mediano_%": 0.7,
+        "ahorro_mediano_eur": 3061,
+        "encarece_%_pisos": 0.0
+      }
+    ]
+  }
+}

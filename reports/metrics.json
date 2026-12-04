@@ -1,0 +1,117 @@
+{
+  "modelo": "LightGBM sobre log(PRICE); DISTRITO con TargetEncoder",
+  "hiperparametros": {
+    "n_estimators": 2222,
+    "learning_rate": 0.01693550554929793,
+    "num_leaves": 100,
+    "min_child_samples": 36,
+    "subsample": 0.8497416192535173,
+    "subsample_freq": 1,
+    "colsample_bytree": 0.8533306831258292,
+    "reg_lambda": 3.3256102959751903
+  },
+  "variables": [
+    "DISTRITO",
+    "PERIOD",
+    "CONSTRUCTEDAREA",
+    "ROOMNUMBER",
+    "BATHNUMBER",
+    "HASTERRACE",
+    "HASLIFT",
+    "HASAIRCONDITIONING",
+    "AMENITYID",
+    "HASPARKINGSPACE",
+    "HASNORTHORIENTATION",
+    "HASSOUTHORIENTATION",
+    "HASEASTORIENTATION",
+    "HASWESTORIENTATION",
+    "HASBOXROOM",
+    "HASWARDROBE",
+    "HASSWIMMINGPOOL",
+    "HASDOORMAN",
+    "HASGARDEN",
+    "ISDUPLEX",
+    "ISSTUDIO",
+    "ISINTOPFLOOR",
+    "FLOORCLEAN",
+    "FLATLOCATIONID",
+    "CADCONSTRUCTIONYEAR",
+    "CADMAXBUILDINGFLOOR",
+    "CADDWELLINGCOUNT",
+    "CADASTRALQUALITYID",
+    "BUILTTYPEID_1",
+    "BUILTTYPEID_2",
+    "BUILTTYPEID_3",
+    "DISTANCE_TO_CITY_CENTER",
+    "DISTANCE_TO_METRO",
+    "DISTANCE_TO_CASTELLANA",
+    "LONGITUDE",
+    "LATITUDE"
+  ],
+  "train": {
+    "MAE_eur": 32998.1765094778,
+    "MAPE_%": 9.102464948092765,
+    "MdAPE_%": 6.680069751414419,
+    "dentro_10%_%": 67.52985651688289,
+    "R2_log": 0.9726492355214186,
+    "R2_eur": 0.9753249911311761
+  },
+  "test": {
+    "MAE_eur": 46563.05405268878,
+    "MAPE_%": 12.365324263894498,
+    "MdAPE_%": 8.76404537005045,
+    "dentro_10%_%": 55.605196233418106,
+    "R2_log": 0.948359313384592,
+    "R2_eur": 0.9362868844261533
+  },
+  "baseline_lineal": {
+    "train": {
+      "MAE_eur": 96085.91254349024,
+      "MAPE_%": 20.242828890169452,
+      "MdAPE_%": 14.698259903114552,
+      "dentro_10%_%": 35.487584844058766,
+      "R2_log": 0.8829740244842659,
+      "R2_eur": -1.0781822574277902
+    },
+    "test": {
+      "MAE_eur": 99843.59814758497,
+      "MAPE_%": 20.383217296639433,
+      "MdAPE_%": 14.774103870854532,
+      "dentro_10%_%": 35.0814488968314,
+      "R2_log": 0.8805603614565495,
+      "R2_eur": -1.4850190415694309
+    }
+  },
+  "test_por_tramo_precio": [
+    {
+      "tramo": "<150k",
+      "pisos": 3271,
+      "MAPE_pct": 15.92,
+      "MdAPE_pct": 9.89
+    },
+    {
+      "tramo": "150-300k",
+      "pisos": 5048,
+      "MAPE_pct": 11.6,
+      "MdAPE_pct": 8.75
+    },
+    {
+      "tramo": "300-600k",
+      "pisos": 3855,
+      "MAPE_pct": 10.45,
+      "MdAPE_pct": 8.04
+    },
+    {
+      "tramo": "600k-1,2M",
+      "pisos": 1760,
+      "MAPE_pct": 11.64,
+      "MdAPE_pct": 8.64
+    },
+    {
+      "tramo": ">1,2M",
+      "pisos": 615,
+      "MAPE_pct": 13.76,
+      "MdAPE_pct": 11.32
+    }
+  ]
+}

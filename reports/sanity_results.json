@@ -1,0 +1,94 @@
+{
+  "aleatorizacion_etiquetas": {
+    "r2_test_modelo_aleatorio": -0.0534,
+    "magnitud_shap_aleatorio_vs_real": 0.273,
+    "spearman_importancia_real_vs_aleatorio": 0.608,
+    "correlacion_media_por_piso": 0.037
+  },
+  "borrado": {
+    "mape_base": 12.0,
+    "curva_orden_shap": [
+      12.0,
+      48.98,
+      61.37,
+      65.68,
+      69.31,
+      73.33,
+      76.08,
+      79.9,
+      82.17,
+      82.52,
+      84.71
+    ],
+    "curva_aleatoria": [
+      12.0,
+      12.57,
+      13.22,
+      14.23,
+      14.89,
+      15.3,
+      15.59,
+      16.77,
+      17.21,
+      25.26,
+      28.65
+    ],
+    "curva_orden_inverso": [
+      12.0,
+      12.01,
+      12.01,
+      12.04,
+      12.05,
+      12.04,
+      12.07,
+      12.1,
+      12.11,
+      12.13,
+      12.21
+    ],
+    "area_bajo_curva": {
+      "shap": 687.7,
+      "aleatoria": 165.4,
+      "inversa": 120.7
+    },
+    "ubicacion_individual_aumento_mape": {
+      "Distrito (precio medio)": 15.9,
+      "Latitud": 6.83,
+      "Longitud": 1.49,
+      "Distancia a Sol": 4.61,
+      "Distancia a la Castellana": 2.35,
+      "Distancia al metro": 0.74
+    },
+    "ubicacion_suma_individuales": 31.91,
+    "ubicacion_grupo_aumento_mape": 39.56
+  },
+  "shap_vs_lime": {
+    "pisos": 100,
+    "solape_top5_medio_%": 63.6,
+    "mismo_signo_%": 97.6,
+    "lime_r2_mediana": 0.194,
+    "lime_r2_p10_p90": [
+      0.07,
+      0.585
+    ],
+    "lime_estabilidad_jaccard_top5_10_semillas": 0.747,
+    "lime_coef_variacion_mediano_pesos": 0.181
+  },
+  "estabilidad_shap": {
+    "spearman_importancia_global_entre_semillas": 0.999,
+    "correlacion_shap_top12": {
+      "Metros construidos": 1.0,
+      "Distrito (precio medio)": 1.0,
+      "Latitud": 0.997,
+      "Baños": 0.997,
+      "Distancia a Sol": 0.998,
+      "Ascensor": 0.999,
+      "Distancia a la Castellana": 0.994,
+      "Planta": 0.998,
+      "A reformar": 0.999,
+      "Calidad catastral": 0.994,
+      "Piscina": 0.999,
+      "Trimestre": 0.997
+    }
+  }
+}
